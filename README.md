@@ -21,6 +21,15 @@ python app.py
   "prediction": 150.23
 }
 
+## Error Handling
+
+The API validates input data and returns appropriate error messages.
+
+Example:
+
+{
+  "error": "Invalid input. Expected 10 features."
+}
 
 👉 “Future improvements”
 - Deploy on AWS
